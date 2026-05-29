@@ -1,0 +1,8 @@
+interface:
+  display_name: "HT UI/UX Design System"
+  short_description: "环天 B 端产品 UI/UX 设计规范与验证技能"
+  brand_color: "#0E6FF2"
+  default_prompt: "Use $ht-uiux-design-system to design, review, or validate a B-end product page against the HT company UI/UX standard."
+
+policy:
+  allow_implicit_invocation: true
